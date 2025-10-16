@@ -1,0 +1,42 @@
+Disease,Medicine 1,Medicine 2,Medicine 3,Medicine 4,Medicine 5
+Fungal infection,Zocon 150mg Tablet,Sebifin 250mg Tablet,Candid 1% Cream,Zole-F 2% Cream,Ketozol 2% Shampoo
+Allergy,Allegra 120mg Tablet,Cetzine 10mg Tablet,EpiPen Injection,Avil 25mg Tablet,Otrivin 0.05% Nasal Spray
+GERD,Pan 40mg Tablet,Nexpro 40mg Tablet,Rantac 150mg Tablet,Digene 200ml Syrup,Gelusil 200ml Suspension
+Chronic cholestasis,Udiliv 300mg Tablet,Questran 4g Sachet,Silybon 140mg Tablet,Liv 52 Tablet,Hepatoguard 100mg Capsule
+Drug Reaction,Allegra 120mg Tablet,Cetzine 10mg Tablet,EpiPen Injection,Wysolone 10mg Tablet,Avil 25mg Tablet
+Peptic ulcer disease,Pan 40mg Tablet,Nexpro 40mg Tablet,Rantac 150mg Tablet,Digene 200ml Syrup,Gelusil 200ml Suspension
+AIDS,Duovir 300mg Tablet,Viraday 600mg Tablet,Viramune 200mg Tablet,Combivir 300mg Tablet,Aptivus Capsule
+Diabetes,Glyciphage 500mg Tablet,Amaryl 2mg Tablet,Daonil 5mg Tablet,Human Actrapid 100IU/mL Injection,Basalog 30/70 Insulin Pen
+Gastroenteritis,Electral Powder,Imodium 2mg Capsule,Norflox-TZ Tablet,Tiorfan 100mg Tablet,Enterogermina 2 Billion CFU Vial
+Bronchial Asthma,Asthalin 100mcg Inhaler,Bricanyl 2.5mg Tablet,Budecort 200 Inhaler,Singulair 10mg Tablet,Medrol 4mg Tablet
+Hypertension,Cardace 5mg Tablet,Betaloc 50mg Tablet,Amlong 5mg Tablet,Telma 40mg Tablet,Losar 50mg Tablet
+Migraine,Suminat 50mg Tablet,Naprosyn 500mg Tablet,Rizact 10mg Tablet,Frova 45mg Tablet,Domkal 75mg Tablet
+Cervical spondylosis,Voveran 50mg Tablet,Myoril 4mg Capsule,Zerodol 50mg Tablet,Flexon-MR Tablet,Voltaren Emulgel
+Paralysis (brain hemorrhage),Acitrom 2mg Tablet,Clopilet 75mg Tablet,Amlong 5mg Tablet,Neurobion 1ml Injection,Citicoline 500mg Tablet
+Jaundice,Liv 52 Syrup,Silybon 140mg Tablet,Essentiale-L Capsule,Livogen 250mg Tablet,Liv.52 DS Tablet
+Malaria,Lariago 250mg Tablet,Malirid 15mg Tablet,Artefan 20/120mg Tablet,Coartem 20/120mg Tablet,Riamet 20/120mg Tablet
+Chicken pox,Zovirax 400mg Tablet,Zovirax 800mg Tablet,Crocin 650mg Tablet,Calpol 250mg/5ml Suspension,Zovirax 5% Cream
+Dengue,Electral Powde,Crocin 650mg Tablet,Calpol 250mg/5ml Suspension,Caripill Tablet,Multivite Capsule
+Typhoid,Ciplox 500mg Tablet,Taxim-O 200mg Tablet,Oflox 200mg Tablet,Electral Powder,Dolo 650mg Tablet
+hepatitis A,Vaccination,Antiviral drugs,IV fluids,Blood transfusions,Liver transplant
+Hepatitis B,Baraclude 0.5mg Tablet,Hepbest 300mg Tablet,Engerix-B Injection,Genevac-B Injection,Liv 52 Syrup
+Hepatitis C,Hepcinat 400mg Tablet,Ledviclear Tablet,Daklinza 60mg Tablet,Ribavirin 200mg Tablet,Liv 52 Syrup
+Hepatitis D,Antiviral drugs,IV fluids,Blood transfusions,Platelet transfusions,Liver transplant
+Hepatitis E,Alcohol cessation,Corticosteroids,IV fluids,Liver transplant,Nutritional support
+Alcoholic hepatitis,Liv 52 DS Tablet,Silybon 140mg Tablet,Hepatoguard 100mg Capsule,Essentiale-L Capsule,Livogen 250mg Tablet
+Tuberculosis,Rifadin 450mg Tablet,Inhacef 300mg Tablet,Pyrazid 500mg Tablet,Embid 400mg Tablet,Stramycin 1g Injection
+Common Cold,Cheston Cold Tablet,Allerhin Cold Tablet,Sinamum Cold n Flu Tablet,D-Cold Total Tablet,Crocin Cold and Flu Tablet
+Pneumonia,Augmentin 625mg Tablet,Azithral 500mg Tablet,Claforan 1g Injection,Xorimax 400mg Tablet,Cefexime 250mg Tablet
+Dimorphic hemmorhoids(piles),Nitroglycerin,Aspirin,Beta-blockers,Calcium channel blockers,Thrombolytic drugs
+Heart attack,Ecosprin 150mg Tablet,Clopilet 75mg Tablet,Atorvast 10mg Tablet,Metcard 2.5mg Tablet,Nitro Quick 0.4mg Sublingual Tablet
+Varicose veins,Daflon 500mg Tablet,Venoruton 300mg Capsule,Rutin 500mg Tablet,Veno-guard 100mg Capsule,Venofort 100mg Tablet
+Hypothyroidism,Eltroxin 50mcg Tablet,Thyronorm 50mcg Tablet,Eutirox 75mcg Tablet,Thyrox 100mcg Tablet,L-Throid 50mcg Tablet
+Hyperthyroidism,Tapazole 10mg Tablet,Neomercazole 5mg Tablet,Thyrocet 50mg Tablet,Thyrostat 50mg Tablet,Antithyro 5mg Tablet
+Hypoglycemia,Glucagon Injection,Glucose Tablets,Dextrose 50% Injection,Proglycem ,Baqsimi 
+Osteoarthristis,Aceclofenac 100mg Tablet,Orthodex Gel,Jointace DN Tablet,Etodolac 300mg Tablet,Orcerin GM Tablet
+Arthritis,Ibuprofen 400mg Tablet,Celecoxib 200mg Capsule,Sulfasalazine 500mg Tablet,Prednisolone 10mg Tablet,Etanercept 25mg Injection
+(vertigo) Paroymsal Positional Vertigo,Meclizine 25mg Tablet,Diazepam 5mg Tablet,Verapamil 40mg Tablet,Metoclopramide 10mg Tablet, Scopolamine 0.5mg Transdermal Patch
+Acne,Adapalene 0.1% Gel,Tretinoin 0.025% Cream,Doxycycline 100mg Capsule,Isotretinoin 20mg Capsule,Benzoyl Peroxide 2.5% Gel
+Urinary tract infection,Nitrofurantoin 100mg Capsule,Fosfomycin 3g Sachet,Trimethoprim/Sulfamethoxazole 160mg/800mg Tablet,Cephalexin 500mg Capsule,Clavulanic Acid 500mg/125mg Tablet
+Psoriasis,Calcipotriene 0.005% Ointment,Cyclosporine 100mg Capsule,Acitretin 25mg Capsule,Etanercept 50mg Injection,Apremilast 30mg Tablet
+Impetigo,Mupirocin 2% Ointment,Retapamulin 1% Ointment,Cephalexin 500mg Capsule,Amoxicillin-Clavulanate 500mg/125mg Tablet,Clindamycin 300mg Capsule
